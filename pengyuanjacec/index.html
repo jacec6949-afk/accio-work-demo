@@ -475,7 +475,7 @@ h2.sec-title{
 .jace-qr-dialog img{display:block;margin:12px auto 14px;width:min(310px,73vw);height:auto;max-height:70vh;object-fit:contain;background:#fff;padding:12px;border-radius:9px}
 .jace-qr-dialog p{color:#F2EFE9;text-align:center;font-size:13px}
 .jace-qr-dialog .qr-close{position:absolute;right:10px;top:7px;border:0;color:white;background:transparent;font-size:28px;cursor:pointer;padding:0 10px}
-</style>
+.jace-wechat{margin-top:10px}.jace-wechat h3{font-size:15px}</style>
 </head>
 <body>
 
@@ -520,8 +520,8 @@ h2.sec-title{
     </div>
     <div>
       <div class="f-title">联系</div>
-      <ul class="f-list" id="footerContact"></ul><div class="jace-wechat" id="wechat-contact">
-  <h3>添加 Jacec 微信</h3>
+      <div class="jace-wechat" id="wechat-contact">
+  <h3>手机：17602002521</h3>
   <p>微信号：Jace09098</p>
   <button type="button" class="qr-zoom-trigger" id="qrOpen" aria-label="点击放大微信二维码">
     <img src="wechat-jacec-qr.png" alt="Jacec 的微信二维码" width="120" height="120">
@@ -1308,9 +1308,7 @@ SITE.guides = [
   document.getElementById("footerLinks").innerHTML = SITE.officialLinks.map(function(l){
     return '<li><a href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+' ↗</a></li>';
   }).join("");
-  document.getElementById("footerContact").innerHTML = SITE.contact.map(function(c){
-    return '<li>'+c[0]+'：'+c[1]+'</li>';
-  }).join("");
+  
   document.getElementById("copyright").textContent = "© " + new Date().getFullYear() + " " + SITE.siteName + " · 内容仅供参考";
   document.getElementById("updated").textContent = SITE.updated;
 
