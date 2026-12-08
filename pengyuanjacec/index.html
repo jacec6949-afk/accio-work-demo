@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Accio Work · Jace钟 · AI落地</title>
+<title>Accio Work · Jacec · AI落地</title>
 <meta name="description" content="Accio Work 产品介绍、套餐价格、功能清单与实战案例汇总门户。">
 <style>
 /* ============================================================
@@ -461,7 +461,21 @@ h2.sec-title{
   .site-header,.hero-actions,.site-footer,.detail-nav,.back-home{display:none}
   body{background:#fff}
 }
-.jace-wechat{margin-top:20px;padding:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;text-align:center;max-width:310px}.jace-wechat h3{font-size:16px;color:#F2EFE9}.jace-wechat p{font-size:12.5px;margin:8px auto 12px;color:#A9AFBA}.jace-wechat>a{display:flex;align-items:center;flex-direction:column;gap:9px;color:#E5D5BC}.jace-wechat img{width:200px;height:200px;background:#fff;padding:8px;border-radius:10px}.jace-wechat .jace-fallback a{color:#D0AB76;text-decoration:underline}.site-footer .wrap{grid-template-columns:1.1fr .7fr .7fr 1.3fr}@media(max-width:720px){.site-footer .wrap{grid-template-columns:1fr}}</style>
+.jace-wechat{margin-top:20px;padding:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;text-align:center;max-width:310px}.jace-wechat h3{font-size:16px;color:#F2EFE9}.jace-wechat p{font-size:12.5px;margin:8px auto 12px;color:#A9AFBA}.jace-wechat>a{display:flex;align-items:center;flex-direction:column;gap:9px;color:#E5D5BC}.jace-wechat img{width:200px;height:200px;background:#fff;padding:8px;border-radius:10px}.jace-wechat .jace-fallback a{color:#D0AB76;text-decoration:underline}.site-footer .wrap{grid-template-columns:1.1fr .7fr .7fr 1.3fr}@media(max-width:720px){.site-footer .wrap{grid-template-columns:1fr}}
+/* Jacec footer QR: compact preview with accessible enlargement */
+.jace-wechat{margin-top:12px;padding:14px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);border-radius:12px;text-align:center;max-width:220px}
+.jace-wechat h3{font-size:14px;color:#F2EFE9;margin:0}
+.jace-wechat p{font-size:12px;margin:5px 0 9px;color:#A9AFBA}
+.jace-wechat .qr-zoom-trigger{display:block;margin:8px auto 0;background:#fff;border:0;border-radius:9px;padding:7px;cursor:zoom-in}
+.jace-wechat .qr-zoom-trigger img{display:block;width:120px;height:120px;object-fit:contain}
+.jace-wechat .qr-hint{color:#C9A87C;font-size:11.5px;margin:9px 0 0}
+.jace-qr-lightbox{position:fixed;inset:0;background:rgba(0,0,0,.76);z-index:10000;padding:24px;display:none;align-items:center;justify-content:center}
+.jace-qr-lightbox.is-open{display:flex}
+.jace-qr-dialog{position:relative;width:min(410px,94vw);background:#15191e;border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:30px 22px 20px;box-shadow:0 28px 80px rgba(0,0,0,.36)}
+.jace-qr-dialog img{display:block;margin:12px auto 14px;width:min(310px,73vw);height:auto;max-height:70vh;object-fit:contain;background:#fff;padding:12px;border-radius:9px}
+.jace-qr-dialog p{color:#F2EFE9;text-align:center;font-size:13px}
+.jace-qr-dialog .qr-close{position:absolute;right:10px;top:7px;border:0;color:white;background:transparent;font-size:28px;cursor:pointer;padding:0 10px}
+</style>
 </head>
 <body>
 
@@ -469,7 +483,7 @@ h2.sec-title{
   <div class="wrap">
     <a href="#/" class="logo">
       <span class="logo-mark">A</span>
-      <span>Accio Work · Jace钟 · AI落地</span>
+      <span>Accio Work · Jacec · AI落地</span>
     </a>
     <nav class="nav" id="nav">
       <a href="#intro">介绍</a>
@@ -488,7 +502,7 @@ h2.sec-title{
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <div class="f-brand"><span class="logo-mark">A</span> Accio Work · Jace钟 · AI落地</div>
+      <div class="f-brand"><span class="logo-mark">A</span> Accio Work · Jacec · AI落地</div>
       <p>把跨境生意里重复、繁琐、需要专业判断的环节，交给能自主执行的智能体团队。</p>
     </div>
     <div>
@@ -506,7 +520,21 @@ h2.sec-title{
     </div>
     <div>
       <div class="f-title">联系</div>
-      <ul class="f-list" id="footerContact"></ul><div class="jace-wechat" id="wechat-contact"><h3>添加 Jace 微信</h3><p>微信号：Jace09098</p><img src="https://api.qrserver.com/v1/create-qr-code/?size=320x320&amp;data=Jace09098" alt="微信 Jace09098 联系二维码" width="200" height="200"><p>扫码添加微信</p></div>
+      <ul class="f-list" id="footerContact"></ul><div class="jace-wechat" id="wechat-contact">
+  <h3>添加 Jacec 微信</h3>
+  <p>微信号：Jace09098</p>
+  <button type="button" class="qr-zoom-trigger" id="qrOpen" aria-label="点击放大微信二维码">
+    <img src="wechat-jacec-qr.png" alt="Jacec 的微信二维码" width="120" height="120">
+  </button>
+  <p class="qr-hint">点击二维码放大查看</p>
+</div>
+<div class="jace-qr-lightbox" id="qrLightbox" role="dialog" aria-modal="true" aria-label="微信二维码放大查看" aria-hidden="true">
+  <div class="jace-qr-dialog">
+    <button type="button" class="qr-close" id="qrClose" aria-label="关闭二维码">×</button>
+    <img src="wechat-jacec-qr.png" alt="Jacec 微信二维码放大图">
+    <p>微信：Jace09098 · 扫码添加好友</p>
+  </div>
+</div>
     </div>
   </div>
   <div class="f-bottom">
@@ -540,7 +568,7 @@ h2.sec-title{
    ================================================================ */
 const SITE = {
   brand: "Accio Work",
-  siteName: "Accio Work · Jace钟 · AI落地",
+  siteName: "Accio Work · Jacec · AI落地",
   updated: "2026-12-05",
   hero: {
     eyebrow: "Accio Work · 跨境生意智能体工作台",
@@ -1298,6 +1326,24 @@ SITE.guides = [
   window.addEventListener("resize", function(){ requestAnimationFrame(markScrollables); });
   window.addEventListener("load", function(){ requestAnimationFrame(markScrollables); });
   route();
+})();
+</script>
+<script>
+(function(){
+  var modal=document.getElementById('qrLightbox');
+  var open=document.getElementById('qrOpen');
+  var close=document.getElementById('qrClose');
+  if(!modal||!open||!close) return;
+  function setOpen(flag){
+    modal.classList.toggle('is-open',flag);
+    modal.setAttribute('aria-hidden',flag?'false':'true');
+    document.body.style.overflow=flag?'hidden':'';
+    if(flag) close.focus(); else open.focus();
+  }
+  open.addEventListener('click',function(){setOpen(true)});
+  close.addEventListener('click',function(){setOpen(false)});
+  modal.addEventListener('click',function(e){if(e.target===modal)setOpen(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('is-open'))setOpen(false)});
 })();
 </script>
 </body>
